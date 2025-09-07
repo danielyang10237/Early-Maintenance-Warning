@@ -1,0 +1,15 @@
+/.ipynb_checkpoints
+/model1_data
+/model2_data
+/model3_data
+/NAVSEA
+/cleaned_data_NAVSEA.csv
+/cleaned2_data_NAVSEA.csv
+/cleaned3_data_NAVSEA.csv
+/cleaned4_data_NAVSEA.csv
+/cleaned5_data_NAVSEA.csv
+/cleaned6_data_NAVSEA.csv
+/all_data_NAVSEA.csv
+/training_data2.csv
+/evaluation_data2.csv
+.DS_Store
